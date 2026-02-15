@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IIT-Core | EE & CSE GATE + Placement</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&display=swap');
+        
+        body { 
+            font-family: 'Space Grotesk', sans-serif; 
+            background-color: #050505; 
+            color: #ffffff;
+            margin: 0;
+        }
+
+        .gradient-ee { background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%); }
+        .gradient-cs { background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%); }
+        
+        .mentor-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+
+        .mentor-card:hover {
+            transform: translateY(-10px);
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+
+        details summary::-webkit-details-marker { display: none; }
+        
+        .sticky-nav {
+            background: rgba(5, 5, 5, 0.8);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .accordion-content {
+            transition: all 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="sticky-nav fixed w-full z-50 py-4 px-6 md:px-12 flex justify-between items-center">
+        <div class="text-2xl font-bold tracking-tighter">IIT<span class="text-amber-500">EXPERTS</span></div>
+        <div class="hidden md:flex space-x-8 font-medium text-sm uppercase tracking-widest">
+            <a href="#mentors" class="hover:text-amber-500 transition">Mentors</a>
+            <a href="#ee-curriculum" class="hover:text-amber-500 transition">EE Course</a>
+            <a href="#cs-curriculum" class="hover:text-blue-500 transition">CS Course</a>
+        </div>
+        <button class="bg-white text-black px-6 py-2 rounded-full font-bold text-sm hover:bg-amber-500 transition">ENROLL NOW</button>
+    </nav>
+
+    <header class="pt-32 pb-20 px-6 text-center">
+        <div data-aos="fade-down">
+            <span class="border border-amber-500 text-amber-500 px-4 py-1 rounded-full text-xs font-bold uppercase">New Startup Batch 2026</span>
+            <h1 class="text-5xl md:text-8xl font-bold mt-6 mb-8">Crack GATE & <br><span class="text-amber-500">Placements</span> Together.</h1>
+            <p class="text-gray-400 max-w-2xl mx-auto text-lg md:text-xl mb-10">
+                The only platform led by IITians that balances rigorous competitive exam theory with industry-standard coding skills.
+            </p>
+        </div>
+    </header>
+
+    <section id="mentors" class="py-20 px-6 bg-[#080808]">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-16 uppercase tracking-widest">Founding Mentors</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="mentor-card p-8 rounded-3xl text-center" data-aos="fade-right">
+                    <img src="b.jpg" alt="Anshuman Sharma" class="w-40 h-40 rounded-full mx-auto mb-6 object-cover border-4 border-amber-500">
+                    <h3 class="text-2xl font-bold">Anshuman Sharma</h3>
+                    <p class="text-amber-500 font-bold mb-4">Electrical Engineering Expert (IIT)</p>
+                    <p class="text-gray-400 text-sm mb-6">Expert in Core Electrical concepts, specializing in Power Electronics and Control Systems for GATE AIR and PSU placements.</p>
+                    <a href="https://www.linkedin.com/in/anshuman-sharma-137018373" class="text-white text-xl hover:text-amber-500"><i class="fab fa-linkedin"></i></a>
+                </div>
+
+                <div class="mentor-card p-8 rounded-3xl text-center" data-aos="fade-left">
+                    <img src="a.jpg" alt="Abhay Upadhyay" class="w-40 h-40 rounded-full mx-auto mb-6 object-cover border-4 border-blue-500">
+                    <h3 class="text-2xl font-bold">Abhay Upadhyay</h3>
+                    <p class="text-blue-500 font-bold mb-4">Computer Science Expert (IIT)</p>
+                    <p class="text-gray-400 text-sm mb-6">Specialist in Data Structures, Algorithms, and System Design. Guiding students to FAANG placements and Top GATE CS scores.</p>
+                    <a href="https://www.linkedin.com/in/abhay-upadhyay-22a1a7236/" class="text-white text-xl hover:text-blue-500"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ee-curriculum" class="py-20 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 border-l-8 border-amber-500 pl-6 uppercase">Electrical Engineering Course</h2>
+            <div class="space-y-4">
+                
+                <details class="mentor-card rounded-2xl group">
+                    <summary class="p-6 cursor-pointer flex justify-between items-center font-bold text-xl">
+                        Signals and Systems
+                        <span class="text-amber-500 group-open:rotate-180 transition-transform">+</span>
+                    </summary>
+                    <div class="p-6 pt-0 grid md:grid-cols-2 gap-6 text-sm leading-relaxed">
+                        <div class="bg-white/5 p-4 rounded-xl border-t-2 border-amber-500">
+                            <h4 class="font-bold text-amber-500 mb-2 underline">GATE TRACK</h4>
+                            <p>Continuous & Discrete time signals, LTI systems, Fourier Series/Transforms, Laplace & Z-Transforms.</p>
+                        </div>
+                        <div class="bg-white/5 p-4 rounded-xl border-t-2 border-gray-400">
+                            <h4 class="font-bold text-gray-200 mb-2 underline">PLACEMENT TRACK</h4>
+                            <p>Application of Signal Processing in DSP chips, MATLAB implementation, and filter design interviews.</p>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="mentor-card rounded-2xl group">
+                    <summary class="p-6 cursor-pointer flex justify-between items-center font-bold text-xl">
+                        Control Systems
+                        <span class="text-amber-500 group-open:rotate-180 transition-transform">+</span>
+                    </summary>
+                    <div class="p-6 pt-0 grid md:grid-cols-2 gap-6 text-sm">
+                        <div class="bg-white/5 p-4 rounded-xl border-t-2 border-amber-500">
+                            <h4 class="font-bold text-amber-500 mb-2 underline">GATE TRACK</h4>
+                            <p>Transfer functions, Block diagram reduction, Routh-Hurwitz, Root Locus, Nyquist and Bode plots.</p>
+                        </div>
+                        <div class="bg-white/5 p-4 rounded-xl border-t-2 border-gray-400">
+                            <h4 class="font-bold text-gray-200 mb-2 underline">PLACEMENT TRACK</h4>
+                            <p>Industrial Automation, PID Controller tuning basics, and state-space analysis for Robotics.</p>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="mentor-card rounded-2xl group">
+                    <summary class="p-6 cursor-pointer flex justify-between items-center font-bold text-xl">
+                        Analog & Digital Electronics
+                        <span class="text-amber-500 group-open:rotate-180 transition-transform">+</span>
+                    </summary>
+                    <div class="p-6 pt-0 grid md:grid-cols-2 gap-6 text-sm">
+                        <div class="bg-white/5 p-4 rounded-xl border-t-2 border-amber-500">
+                            <h4 class="font-bold text-amber-500 mb-2 underline">GATE TRACK</h4>
+                            <p>Diode circuits, BJT/FET biasing, Op-Amps, Logic Gates, Multiplexers, Counters, and Registers.</p>
+                        </div>
+                        <div class="bg-white/5 p-4 rounded-xl border-t-2 border-gray-400">
+                            <h4 class="font-bold text-gray-200 mb-2 underline">PLACEMENT TRACK</h4>
+                            <p>CMOS fabrication, Verilog/VHDL coding basics, and circuit debugging for VLSI roles.</p>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="mentor-card rounded-2xl group">
+                    <summary class="p-6 cursor-pointer flex justify-between items-center font-bold text-xl">
+                        Power Electronics
+                        <span class="text-amber-500 group-open:rotate-180 transition-transform">+</span>
+                    </summary>
+                    <div class="p-6 pt-0 grid md:grid-cols-2 gap-6 text-sm">
+                        <div class="bg-white/5 p-4 rounded-xl border-t-2 border-amber-500">
+                            <h4 class="font-bold text-amber-500 mb-2 underline">GATE TRACK</h4>
+                            <p>SCRs, MOSFETs, IGBT characteristics, DC-DC Converters (Buck/Boost), and Inverters.</p>
+                        </div>
+                        <div class="bg-white/5 p-4 rounded-xl border-t-2 border-gray-400">
+                            <h4 class="font-bold text-gray-200 mb-2 underline">PLACEMENT TRACK</h4>
+                            <p>Electric Vehicle (EV) power train design, SMPS, and Battery Management Systems (BMS).</p>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="cs-curriculum" class="py-20 px-6 bg-[#080808]">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 border-l-8 border-blue-500 pl-6 uppercase">Computer Science Course</h2>
+            <div class="space-y-4">
+                
+                <details class="mentor-card rounded-2xl group">
+                    <summary class="p-6 cursor-pointer flex justify-between items-center font-bold text-xl">
+                        DSA (Data Structures & Algorithms)
+                        <span class="text-blue-500 group-open:rotate-180">+</span>
+                    </summary>
+                    <div class="p-6 pt-0 grid md:grid-cols-2 gap-6 text-sm">
+                        <div class="bg-white/5 p-4 rounded-xl border-t-2 border-blue-500">
+                            <h4 class="font-bold text-blue-500 mb-2 underline">GATE TRACK</h4>
+                            <p>Complexity Analysis, Searching/Sorting, Trees (AVL, B-Tree), Hashing, and Graph Algorithms.</p>
+                        </div>
+                        <div class="bg-white/5 p-4 rounded-xl border-t-2 border-gray-400">
+                            <h4 class="font-bold text-gray-200 mb-2 underline">PLACEMENT TRACK</h4>
+                            <p>LeetCode Pattern Solving, Competitive Programming, Dynamic Programming, and Mock Coding Interviews.</p>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="mentor-card rounded-2xl group">
+                    <summary class="p-6 cursor-pointer flex justify-between items-center font-bold text-xl">
+                        Computer Networks & OS
+                        <span class="text-blue-500 group-open:rotate-180">+</span>
+                    </summary>
+                    <div class="p-6 pt-0 grid md:grid-cols-2 gap-6 text-sm">
+                        <div class="bg-white/5 p-4 rounded-xl border-t-2 border-blue-500">
+                            <h4 class="font-bold text-blue-500 mb-2 underline">GATE TRACK</h4>
+                            <p>ISO/OSI Stack, TCP/IP, IP Addressing, Congestion Control, Process Mgmt, Paging, and Disk Scheduling.</p>
+                        </div>
+                        <div class="bg-white/5 p-4 rounded-xl border-t-2 border-gray-400">
+                            <h4 class="font-bold text-gray-200 mb-2 underline">PLACEMENT TRACK</h4>
+                            <p>Linux Commands, Shell Scripting, Multithreading, Sockets, and HTTP/HTTPS protocol deep-dive.</p>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="mentor-card rounded-2xl group">
+                    <summary class="p-6 cursor-pointer flex justify-between items-center font-bold text-xl">
+                        DBMS & Reasoning
+                        <span class="text-blue-500 group-open:rotate-180">+</span>
+                    </summary>
+                    <div class="p-6 pt-0 grid md:grid-cols-2 gap-6 text-sm">
+                        <div class="bg-white/5 p-4 rounded-xl border-t-2 border-blue-500">
+                            <h4 class="font-bold text-blue-500 mb-2 underline">GATE TRACK</h4>
+                            <p>Relational Algebra, SQL, Normalization (1NF-BCNF), ACID Properties, and Concurrency Control.</p>
+                        </div>
+                        <div class="bg-white/5 p-4 rounded-xl border-t-2 border-gray-400">
+                            <h4 class="font-bold text-gray-200 mb-2 underline">PLACEMENT TRACK</h4>
+                            <p>Advanced SQL Joins, Indexing, NoSQL basics, and Aptitude/Analytical Reasoning for product companies.</p>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6">
+        <div class="max-w-4xl mx-auto gradient-ee p-12 rounded-[3rem] text-black text-center">
+            <h2 class="text-4xl font-bold mb-4 italic underline">Limited Startup Batch Details</h2>
+            <div class="grid md:grid-cols-3 gap-6 text-sm font-bold uppercase tracking-tight mt-8">
+                <div class="bg-white/20 p-4 rounded-2xl">6 Months Intensive</div>
+                <div class="bg-white/20 p-4 rounded-2xl">Daily Live Sessions</div>
+                <div class="bg-white/20 p-4 rounded-2xl">IIT Mentor Support</div>
+            </div>
+            <p class="mt-8 text-lg font-medium max-w-xl mx-auto text-black/80 italic">
+                Get access to both the GATE modules and the Placement modules at an early-bird startup price.
+            </p>
+            <button class="mt-10 bg-black text-white px-12 py-4 rounded-full text-xl font-black hover:scale-110 transition">RESERVE MY SEAT</button>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-gray-600 border-t border-white/5">
+        <p>&copy; 2026 IIT-Experts Startup. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+    </script>
+</body>
+</html>
